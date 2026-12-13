@@ -8,6 +8,20 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [1.0.27] - 2026-12-13
+
 - Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-13).
 
 - **Added**
@@ -390,7 +404,7 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ---
 
-[Unreleased]: https://github.com/Plasius-LTD/sharedassets/compare/v1.0.26...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/sharedassets/compare/v1.0.27...HEAD
 
 ## [1.0.0] - 2026-02-11
 
@@ -428,3 +442,4 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 [1.0.24]: https://github.com/Plasius-LTD/sharedassets/releases/tag/v1.0.24
 [1.0.25]: https://github.com/Plasius-LTD/sharedassets/releases/tag/v1.0.25
 [1.0.26]: https://github.com/Plasius-LTD/sharedassets/releases/tag/v1.0.26
+[1.0.27]: https://github.com/Plasius-LTD/sharedassets/releases/tag/v1.0.27
