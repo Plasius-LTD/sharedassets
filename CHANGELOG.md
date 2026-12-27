@@ -15,7 +15,8 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
   - (placeholder)
 
 - **Fixed**
-  - (placeholder)
+  - Corrected the Node.js compatibility claim for both module formats and
+    added a Vite browser example for loading SVG URLs (#59).
 
 - **Security**
   - (placeholder)
