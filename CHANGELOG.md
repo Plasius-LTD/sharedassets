@@ -15,6 +15,20 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
   - (placeholder)
 
 - **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [1.0.28] - 2026-12-27
+
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
   - Corrected the Node.js compatibility claim for both module formats and
     added a Vite browser example for loading SVG URLs (#59).
 
@@ -405,7 +419,7 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ---
 
-[Unreleased]: https://github.com/Plasius-LTD/sharedassets/compare/v1.0.27...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/sharedassets/compare/v1.0.28...HEAD
 
 ## [1.0.0] - 2026-02-11
 
@@ -444,3 +458,4 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 [1.0.25]: https://github.com/Plasius-LTD/sharedassets/releases/tag/v1.0.25
 [1.0.26]: https://github.com/Plasius-LTD/sharedassets/releases/tag/v1.0.26
 [1.0.27]: https://github.com/Plasius-LTD/sharedassets/releases/tag/v1.0.27
+[1.0.28]: https://github.com/Plasius-LTD/sharedassets/releases/tag/v1.0.28
