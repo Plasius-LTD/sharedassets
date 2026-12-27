@@ -9,7 +9,7 @@
 
 ## Decision
 
-Keep dual output and enforce a runtime-compatible CJS boundary by:
+Keep dual output and identify the CommonJS JavaScript files by:
 
 - generating `dist-cjs/package.json` with `{ "type": "commonjs" }` as part of `build:cjs`;
 - validating this metadata in `pack:check`;
@@ -17,6 +17,12 @@ Keep dual output and enforce a runtime-compatible CJS boundary by:
 
 ## Consequences
 
-- Node CommonJS consumers can reliably load `@plasius/sharedassets` via `require(...)`.
-- ESM consumers remain unchanged.
-- CD publish checks fail fast if CJS runtime compatibility metadata is missing.
+- The CommonJS marker selects the JavaScript module format. Both entry points
+  also import SVGs. A browser build must resolve those assets to URL strings
+  for the five named exports. Plain Node.js has no built-in SVG loader, so
+  neither an unbundled import nor a direct require can load the package.
+- Keep the existing imports, artwork and theme slots. Use Vite's default asset
+  handling or an equivalent SVG URL loader. See the [browser build example](../../README.md#usage).
+- Package checks verify CommonJS metadata. Exercise the packed package with
+  both import and require plus the shell's dynamic import to verify asset URLs.
+  Mocked SVG imports alone cannot demonstrate that the bundler emits the files.
